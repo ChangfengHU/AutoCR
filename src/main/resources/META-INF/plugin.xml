@@ -170,5 +170,14 @@
             <add-to-group group-id="EditorPopupMenu" anchor="last"/>
             <add-to-group group-id="ProjectViewPopupMenu" anchor="last"/>
         </group>
+
+        <!-- 生成经过指定方法ID集合的路径查询（复制到Neo4j执行） -->
+        <action id="AutoCR.PathThroughNodes"
+                class="com.vyibc.autocr.action.GeneratePathThroughNodesAction"
+                text="路径包含指定方法ID"
+                description="生成经过指定方法ID集合的调用路径查询（Cypher）">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+        </action>
     </actions>
 </idea-plugin>
